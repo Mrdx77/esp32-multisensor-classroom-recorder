@@ -1,0 +1,13 @@
+# Kredensial asli - JANGAN pernah di-commit
+Secrets.h
+
+# Arduino IDE / build artifacts
+*.hex
+*.bin
+*.elf
+build/
+.pio/
+
+# OS files
+.DS_Store
+Thumbs.db
